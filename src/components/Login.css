@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.login-container {
+  min-height: 100vh;
+  width: 100vw;              /* 👈 FULL WIDTH */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+
+
+/* MAIN CARD */
+.login-wrapper {
+  width: 100%;
+  max-width: 1200px;   /* 👈 controls content width */
+  height: 460px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+
+
+/* LEFT */
+.login-left {
+  flex: 1;
+  padding: 50px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* 👈 CENTER CONTENT */
+}
+
+
+.login-left h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.login-left p {
+  font-size: 15px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+/* RIGHT */
+.login-right {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 50px;
+  color: #333;
+}
+
+.login-right h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.login-right input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  background: #f9f9f9;      /* 👈 lighter */
+  color: #333;
+}
+
+.login-right input::placeholder {
+  color: #999;
+}
+
+
+.login-right button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;   /* 👈 breathing space */
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.login-right button:hover {
+  opacity: 0.9;
+}
+
+.links {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.links span {
+  cursor: pointer;
+  color: #666;
+}
+
+.links span:hover {
+  text-decoration: underline;
+}
+
+/* 📱 RESPONSIVE */
+@media (min-width: 1400px) {
+  .login-wrapper {
+    max-width: 1400px;
+  }
+}
+
